@@ -1,0 +1,5 @@
+# 不推送到 GitHub 的文件或目录
+README.md
+docs/
+test-data/
+.env
